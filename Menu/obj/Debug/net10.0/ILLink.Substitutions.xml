@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<linker>
+  <assembly fullname="Menu">
+    <resource name="FSharpSignatureData.Menu" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedData.Menu" action="remove"></resource>
+    <resource name="FSharpSignatureDataB.Menu" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedDataB.Menu" action="remove"></resource>
+    <resource name="FSharpOptimizationData.Menu" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedData.Menu" action="remove"></resource>
+    <resource name="FSharpOptimizationDataB.Menu" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedDataB.Menu" action="remove"></resource>
+    <resource name="FSharpOptimizationInfo.Menu" action="remove"></resource>
+    <resource name="FSharpSignatureInfo.Menu" action="remove"></resource>
+  </assembly>
+</linker>
