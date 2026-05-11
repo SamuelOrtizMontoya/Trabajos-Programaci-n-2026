@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<linker>
+  <assembly fullname="generic">
+    <resource name="FSharpSignatureData.generic" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedData.generic" action="remove"></resource>
+    <resource name="FSharpSignatureDataB.generic" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedDataB.generic" action="remove"></resource>
+    <resource name="FSharpOptimizationData.generic" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedData.generic" action="remove"></resource>
+    <resource name="FSharpOptimizationDataB.generic" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedDataB.generic" action="remove"></resource>
+    <resource name="FSharpOptimizationInfo.generic" action="remove"></resource>
+    <resource name="FSharpSignatureInfo.generic" action="remove"></resource>
+  </assembly>
+</linker>
